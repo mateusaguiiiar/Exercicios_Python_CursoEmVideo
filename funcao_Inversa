@@ -1,0 +1,24 @@
+import numpy as np
+
+print("Digite os valores da matriz 2x2:")
+
+a = float(input("Elemento [0,0]: "))
+b = float(input("Elemento [0,1]: "))
+c = float(input("Elemento [1,0]: "))
+d = float(input("Elemento [1,1]: "))
+
+matriz = np.array([[a, b],
+                   [c, d]])
+
+det = np.linalg.det(matriz)
+
+if det == 0:
+    print("\nA matriz não possui inversa (determinante = 0).")
+else:
+    inversa = np.linalg.inv(matriz)
+
+    print("\nMatriz original:")
+    print(matriz)
+
+    print("\nMatriz inversa:")
+    print(inversa)
